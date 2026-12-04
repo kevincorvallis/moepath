@@ -1,0 +1,17 @@
+[project]
+name = "moepath"
+version = "0.1.0"
+description = "Zero-extra-sync lookahead prefetching and graph-ordered compact packs for SSD MoE streaming on Apple Silicon"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mlx-lm>=0.32.1", "mlx-vlm>=0.7.12,<0.8", "numpy"]
+
+[project.scripts]
+moepath = "moepath.cli:main"
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["moepath", "streamlx"]

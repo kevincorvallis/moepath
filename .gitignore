@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+
+# Local checkpoints, packed expert data, traces, and raw benchmark runs
+*.safetensors
+experts.bin
+/bench-runs/
